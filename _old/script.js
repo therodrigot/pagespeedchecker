@@ -330,6 +330,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     fill: false
                 }
             ];
+            console.log(datasets);
 
             if (currentChart) {
                 currentChart.destroy();
