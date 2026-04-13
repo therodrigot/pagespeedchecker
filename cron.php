@@ -21,7 +21,7 @@ if (empty($urls)) {
 }
 
 function fetchPageSpeed($url, $strategy) {
-    $apiUrl = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=" . urlencode($url) . "&strategy=" . $strategy . "&key=" . API_KEY;
+    $apiUrl = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=" . urlencode($url) . "&strategy=" . $strategy . "&category=performance&category=accessibility&category=best-practices&category=seo&key=" . API_KEY;
     
     $ch = curl_init();
     curl_setopt($ch, CURLOPT_URL, $apiUrl);
